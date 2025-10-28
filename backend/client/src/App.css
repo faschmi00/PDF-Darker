@@ -1,0 +1,344 @@
+/* App.css - Apple Style */
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #f0f3f5, #ffffff);
+  color: #1c1c1e;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-container {
+  background-color: #ffffff;
+  padding: 40px 50px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+input[type="file"] {
+  display: block;
+  margin: 20px auto;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button.upload-btn {
+  margin: 20px;
+  padding: 12px 28px;
+  border-radius: 12px;
+  border: none;
+  background-color: #007aff;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 122, 255, 0.3);
+}
+
+button.upload-btn:hover {
+  background-color: #005bb5;
+  box-shadow: 0 6px 12px rgba(0, 122, 255, 0.4);
+}
+
+button.upload-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 6px rgba(0, 122, 255, 0.3);
+}
+
+/* Container für Datei-Input */
+.file-input-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 12px 16px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  overflow: hidden;
+}
+
+.file-input-container:hover {
+  border-color: #007aff;
+  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.2);
+}
+
+/* Verstecke das echte Input */
+.file-input-container input[type="file"] {
+  display: none;
+}
+
+/* Textbereich für Dateiname */
+.file-name {
+  flex: 1;
+  font-size: 1rem;
+  color: #1c1c1e;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-left: 10px;
+}
+
+/* Stylischer Pseudo-Button für „Choose File“ */
+.choose-file-btn {
+  background-color: #007aff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 6px 14px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.choose-file-btn:hover {
+  background-color: #005bb5;
+}
+
+/* Datei-Input: Container schon definiert, nur max-width leicht erweitern */
+.file-input-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;          /* Container breiter als Inhalt */
+  border: 1px solid #ccc;
+  border-radius: 14px;
+  padding: 12px 16px;
+  background-color: #f2f2f7; /* hellgrau wie Apple */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  overflow: hidden;
+}
+
+.file-input-container:hover {
+  border-color: #007aff;
+  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.2);
+}
+
+/* Input verstecken */
+.file-input-container input[type="file"] {
+  display: none;
+}
+
+/* Dateiname */
+.file-name {
+  flex: 1;
+  font-size: 1rem;
+  color: #1c1c1e;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-right: 10px;
+}
+
+/* Pseudo-Button */
+.choose-file-btn {
+  background-color: #007aff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 6px 14px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.choose-file-btn:hover {
+  background-color: #005bb5;
+}
+
+/* Logo oben links, größer */
+.app-logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 200px;       /* vorher 50px → jetzt deutlich größer */
+  height: 200px;      /* proportional anpassen */
+  object-fit: contain;
+  border-radius: 20px; /* optional leicht abgerundet */
+  z-index: 10;         /* damit es über der App-Card bleibt */
+}
+
+/* Settings Icon oben rechts */
+.settings-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 60px;     /* etwas kleiner als das Logo */
+  height: 60px;
+  object-fit: contain;
+  cursor: pointer; /* zeigt an, dass man draufklicken kann */
+  transition: transform 0.2s ease;
+}
+
+.settings-icon:hover {
+  transform: rotate(90deg); /* kleiner Effekt beim Hover */
+}
+
+/* Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(28, 28, 30, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+/* Modal Container im Apple-Stil */
+.modal-container {
+  background: #ffffff;
+  padding: 60px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 700px;
+  text-align: left;
+  animation: fadeIn 0.2s ease;
+}
+
+.modal-container h3 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Checkbox Optionen */
+.setting-option {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.setting-option input[type="checkbox"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.setting-option label {
+  font-size: 1rem;
+  color: #1c1c1e;
+  cursor: pointer;
+}
+
+/* Textfeld */
+.settings-textarea {
+  width: 100%;
+  height: 80px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: none;
+  margin-bottom: 20px;
+  transition: border 0.2s ease;
+}
+
+.settings-textarea:focus {
+  outline: none;
+  border: 1px solid #007aff;
+  box-shadow: 0 0 6px rgba(0, 122, 255, 0.3);
+}
+
+.btn-row{
+  display: flex;
+  justify-content: space-between; /* links und rechts */
+  width: 100%;
+}
+
+
+/* Schließen Button */
+.close-btn {
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+  background-color: #007aff;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+  background-color: #005bb5;
+
+}.reset-btn {
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+  background-color: #007aff;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-right: auto;
+}
+
+.reset-btn:hover {
+  background-color: #005bb5;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Input Feld (GPT-Key) */
+.settings-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  transition: border 0.2s ease;
+}
+
+.settings-input:focus {
+  outline: none;
+  border: 1px solid #007aff;
+  box-shadow: 0 0 6px rgba(0, 122, 255, 0.3);
+}
+
+/* Textarea für Prompt bleibt wie vorher */
+.settings-textarea {
+  width: 100%;
+  min-height: 80px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  resize: none;
+  margin-bottom: 20px;
+  transition: border 0.2s ease;
+}
+
+.settings-textarea:focus {
+  outline: none;
+  border: 1px solid #007aff;
+  box-shadow: 0 0 6px rgba(0, 122, 255, 0.3);
+}

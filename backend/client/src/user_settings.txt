@@ -1,0 +1,8 @@
+{
+  "preiseSchwaerzen": false,
+  "individuelleStellenSchwaerzen": false,
+  "chatGptPromptNutzen": true,
+  "gptApiKey": "DEIN_API_KEY_HIER",
+  "individuellText": "",
+  "aiPrompt": ""
+}
